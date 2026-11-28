@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Mica • Continue this chat",
+  "version": "0.7.0",
+  "description": "Carry the open ChatGPT conversation and selected project evidence into a fresh draft.",
+  "permissions": ["activeTab", "scripting", "storage", "alarms"],
+  "action": {"default_title":"Continue this chat with Mica"},
+  "background": {"service_worker":"background.js"},
+  "options_page": "start.html"
+}
